@@ -1,0 +1,34 @@
+Subject: Request to evaluate document clarity and training access on December 14 and December 15 2026
+
+Hello,
+
+I am writing as David to ask for a calm review of work document clarity and training access from December 14 and December 15 2026. I am describing categories of problems only. I am not reproducing internal specifications or document contents here. I want the people who own the documents and systems to evaluate the source material themselves.
+
+Checked document contradictions fell into several categories. An inspection count did not match the listed steps. Step numbering was duplicated. A named tab did not match the visible tab. A time value had no unit. Revision information conflicted within a pack document. Status wording gave more than one possible status. Required material was missing from a material table. A weight record was incomplete. Stack height wording conflicted with later placement wording. Container condition wording was undefined. Photo orientation was not consistent from picture to picture. Button order changed from row to row. Owner or responsible cells were blank. A letter appeared in a column with dates. Terms a worker needs to act on were left unclear.
+
+Some photos I filed remain unchecked. Those unchecked photos are unchecked. I am not claiming a conclusion from unchecked photos. I am also not claiming any proven safety violation in this email. Any safety conclusion should come from a checked source and the responsible owner.
+
+Training problems also need review. Sign in paths failed across systems. Hearing training audio was not audible enough to follow in the room. Pages became stuck with nothing clear to click. A content area appeared blank. Help guidance looped without solving the stuck page. A shared browser still held a prior session and I logged that session out without opening personal material. A course returned me to the start without making progress clear. Training should be walkable by the worker assigned to it before it is assigned.
+
+Floor files had empty or unclear areas. Some files were very large spreadsheets with long blank areas. A quality map area appeared blank. A file expected for inspection appeared empty. Pictures did not always represent the work being checked. Undefined abbreviations and unclear escalation wording left the first call uncertain. A worker should not have to fight the form before doing the work.
+
+On December 15 a Bluetooth pairing option was offered on a device list. I did not pair. I am including no code and no device identifiers in this email. I am asking IT to evaluate whether floor equipment should offer pairing in that way.
+
+I also dealt with a rusty bin that was hard to move into place. A process can be pushed into working and still not work well for the person handling it physically. Container condition and usable condition need a clear pass or stop check.
+
+My proposal is one clear screen for one job. That screen should show identity and controlling revision and safety stop and setup and inspection and pack and status and escalation and source. Each check should appear once in physical order. Status should allow exactly one current status. Every line should link to its source. Every document needs a named document owner who settles conflicts and answers questions.
+
+A wider idea to evaluate is a closed network for floor instructions in general terms. Floor computers could stay off the open internet for work instructions. Outside access could stay blocked except for emergency broadcast needs defined by the company. Staff who run the work should help shape the screens so the system fits the people using it. Location in an issue report should mean work location and not tracking a person.
+
+Please have IT and the document owners evaluate these categories. Please pick one job and one document and one named owner first. Repair that one example with the people who run it. Measure time spent searching and document related stops and orientation questions before and after. Then decide from measured results whether a wider rollout is earned.
+
+
+Picture record
+
+I have 85 pictures filed from December 14 plus December 15 2026. 80 are from December 14. 5 are from December 15. 10 are marked checked. 75 remain unchecked. I am not claiming a conclusion from unchecked pictures.
+
+I am not attaching internal document pictures plus sensitive screenshots to an ordinary email. Tell me the secure Shape channel Human Resources plus Legal want used plus I will provide the organized picture record through that channel. No pairing code will be included.
+
+Thank you for reviewing this.
+
+David
